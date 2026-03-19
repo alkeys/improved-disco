@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6fbff"/>
+      <stop offset="100%" stop-color="#eef7f1"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f4f7fb"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#2f5f85"/>
+    </marker>
+    <style>
+      .title { font: 700 28px 'Trebuchet MS', 'Segoe UI', sans-serif; fill: #1f2d3d; }
+      .label { font: 600 15px 'Trebuchet MS', 'Segoe UI', sans-serif; fill: #1f2d3d; }
+      .small { font: 500 13px 'Trebuchet MS', 'Segoe UI', sans-serif; fill: #4b5b6b; }
+      .box { fill: url(#card); stroke: #b7c6d6; stroke-width: 2; rx: 12; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="420" fill="url(#bg)"/>
+  <text x="42" y="52" class="title">Flujo real de datos: lectura y conteo de palabras</text>
+
+  <rect class="box" x="40" y="120" width="150" height="95"/>
+  <text x="66" y="160" class="label">1) TXT</text>
+  <text x="58" y="184" class="small">hola.txt / libro</text>
+
+  <rect class="box" x="225" y="120" width="165" height="95"/>
+  <text x="247" y="160" class="label">2) BufReader</text>
+  <text x="243" y="184" class="small">lectura por lineas</text>
+
+  <rect class="box" x="425" y="120" width="165" height="95"/>
+  <text x="449" y="160" class="label">3) Normalizar</text>
+  <text x="450" y="184" class="small">to_lowercase()</text>
+
+  <rect class="box" x="625" y="120" width="165" height="95"/>
+  <text x="660" y="160" class="label">4) Tokens</text>
+  <text x="636" y="184" class="small">split_whitespace()</text>
+
+  <rect class="box" x="825" y="120" width="165" height="95"/>
+  <text x="848" y="160" class="label">5) Limpieza</text>
+  <text x="842" y="184" class="small">trim_matches()</text>
+
+  <rect class="box" x="1025" y="120" width="145" height="95"/>
+  <text x="1057" y="160" class="label">6) Conteo</text>
+  <text x="1043" y="184" class="small">if palabra == x</text>
+
+  <line x1="190" y1="168" x2="225" y2="168" stroke="#2f5f85" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="390" y1="168" x2="425" y2="168" stroke="#2f5f85" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="590" y1="168" x2="625" y2="168" stroke="#2f5f85" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="790" y1="168" x2="825" y2="168" stroke="#2f5f85" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="990" y1="168" x2="1025" y2="168" stroke="#2f5f85" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="260" width="1130" height="115" rx="12" fill="#ffffff" stroke="#d8e3ee" stroke-width="2"/>
+  <text x="62" y="298" class="label">Resultado final:</text>
+  <text x="62" y="328" class="small">La palabra 'hola' aparece N veces.</text>
+  <text x="62" y="352" class="small">La palabra 'rosa' aparece M veces en el libro.</text>
+</svg>
